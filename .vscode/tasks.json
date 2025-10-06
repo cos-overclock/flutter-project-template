@@ -1,0 +1,115 @@
+{
+    "version" :"2.0.0",
+    "tasks": [
+        {
+            "label": "Flutter build apk production",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "apk",
+                "--release",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/release.env",
+                "--flavor=production",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter build apk development",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "apk",
+                "--debug",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/debug.env",
+                "--flavor=development",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter build ios production",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "ios",
+                "--release",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/release.env",
+                "--flavor=production",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter build ios development",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "ios",
+                "--debug",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/debug.env",
+                "--flavor=development",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter build macos production",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "macos",
+                "--release",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/release.env",
+                "--flavor=production",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter build macos development",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "build",
+                "macos",
+                "--debug",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/debug.env",
+                "--flavor=development",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter run production",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "run",
+                "--release",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/release.env",
+                "--flavor=production",
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Flutter run development",
+            "type": "flutter",
+            "command": "flutter",
+            "args": [
+                "run",
+                "--debug",
+                "--dart-define-from-file=./env/.env",
+                "--dart-define-from-file=./env/debug.env",
+                "--flavor=development",
+            ],
+            "group": "build"
+        },
+    ]
+}

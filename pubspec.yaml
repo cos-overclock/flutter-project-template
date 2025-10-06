@@ -1,0 +1,62 @@
+name: flutter_project_template
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ログ
+  talker_flutter: ^5.0.1
+  talker_riverpod_logger: ^5.0.1
+
+  # ルーティング
+  go_router: ^16.2.4
+
+  # 状態管理
+  hooks_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  flutter_hooks:
+
+  # イミュータブルクラス
+  freezed_annotation: ^3.1.0
+
+  # DI
+  get_it: ^8.2.0
+
+  # データベース
+  drift: ^2.28.2
+  drift_flutter: ^0.2.7
+
+  # ファイルパス
+  path_provider: ^2.1.5
+
+  # 起動画面
+  flutter_native_splash: ^2.4.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # リンター
+  flutter_lints: ^5.0.0
+  riverpod_lint: ^2.6.5
+  custom_lint:
+
+  # アイコン生成
+  flutter_launcher_icons: ^0.14.4
+
+  # コード生成
+  build_runner:
+  riverpod_generator: ^2.6.5
+  freezed: ^3.1.0
+  drift_dev: ^2.28.0
+
+flutter:
+  uses-material-design: true
