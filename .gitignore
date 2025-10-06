@@ -46,3 +46,4 @@ app.*.map.json
 
 **/ios/Flutter/Dart-Defines.xcconfig
 **/macos/Flutter/Dart-Defines.xcconfig
+env/*.env

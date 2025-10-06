@@ -1,11 +1,9 @@
 import 'package:talker_flutter/talker_flutter.dart';
 
 final talker = TalkerFlutter.init(
-  // TODO: Flavorに応じて切り替える
   settings: TalkerSettings(
-    enabled: true,
-    useHistory: true,
-    maxHistoryItems: 1000,
-    useConsoleLogs: true,
+    enabled: const String.fromEnvironment('logEnable') == 'true',
+    useHistory: const String.fromEnvironment('logEnable') == 'true',
+    useConsoleLogs: const String.fromEnvironment('logEnable') == 'true',
   ),
 );

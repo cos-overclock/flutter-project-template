@@ -1,16 +1,13 @@
 flutter_native_splash:
   color: "#ffffff"
-  image: assets/logo-production.png
-  branding: assets/branding-production.png
-  branding_bottom_padding: 24
+  image: assets/icon/production/icon.png
   color_dark: "#121212"
-  image_dark: assets/logo-production.png
-  branding_dark: assets/branding-production.png
+  image_dark: assets/icon/production/icon.png
 
   android_12:
-    image: assets/logo-production.png
+    image: assets/icon/production/icon.png
     icon_background_color: "#ffffff"
-    image_dark: assets/logo-production.png
+    image_dark: assets/icon/production/icon.png
     icon_background_color_dark: "#121212"
 
   web: false

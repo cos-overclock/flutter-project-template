@@ -39,6 +39,7 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp.router(
+      title: String.fromEnvironment('appName'),
       theme: theme.light(),
       darkTheme: theme.dark(),
       themeMode: ThemeMode.system,
