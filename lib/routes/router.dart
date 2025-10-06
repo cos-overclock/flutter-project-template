@@ -22,10 +22,13 @@ final router = GoRouter(
   initialLocation: AppRoute.main.path,
   observers: [TalkerRouteObserver(talker)],
   routes: [
-    GoRoute(path: AppRoute.main.path, builder: (context, state) => MainPage()),
+    GoRoute(
+      path: AppRoute.main.path,
+      builder: (context, state) => const MainPage(),
+    ),
     GoRoute(
       path: AppRoute.detail.path,
-      builder: (context, state) => DetailPage(),
+      builder: (context, state) => const DetailPage(),
     ),
     GoRoute(
       path: AppRoute.log.path,

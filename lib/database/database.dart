@@ -16,7 +16,7 @@ class AppDatabase extends _$AppDatabase {
               native: const DriftNativeOptions(
                 databaseDirectory: getApplicationSupportDirectory,
                 shareAcrossIsolates: true,
-                isolateDebugLog: String.fromEnvironment('logEnable') == 'true',
+                isolateDebugLog: bool.fromEnvironment('logEnable'),
               ),
             ),
       );
